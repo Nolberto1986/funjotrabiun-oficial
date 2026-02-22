@@ -14,6 +14,8 @@ const navLinks = document.querySelector('.nav-links');
 
 mobileBtn?.addEventListener('click', () => {
     navLinks.classList.toggle('active');
+    const navbar = document.getElementById('navbar');
+    navbar.classList.toggle('mobile-nav-active');
     const icon = mobileBtn.querySelector('i');
     if (navLinks.classList.contains('active')) {
         icon.classList.replace('fa-bars', 'fa-times');
